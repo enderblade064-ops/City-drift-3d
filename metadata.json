@@ -1,0 +1,8 @@
+{
+  "name": "Remix City Drift 3D",
+  "description": "Experience high-speed mobile racing with realistic cars, bustling city traffic, intuitive touch controls, and a dynamic scoring system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
